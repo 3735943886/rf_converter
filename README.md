@@ -12,12 +12,22 @@ The `RF Converter` is a custom component for Home Assistant that enables direct 
 
 **Prerequisite**: Download the `Safemate` app (the vendor's official app) on a mobile device and sign up. Add a remote controller and keys as instructed by the vendor.
 
-### 1\. Installation via HACS (Recommended)
+### 1\. Installation via the Marketplace (Recommended)
 
-1.  **Add Custom Repository**: In Home Assistant, go to **HACS** \> **Integrations**. Click the three-dot menu in the top right and select **Custom repositories**.
-2.  **Enter Repository Details**: In the pop-up, enter `https://github.com/3735943886/rf_converter` as the **Repository URL**. For the **Category**, select **Integration**. Then, click **Add**.
-3.  **Install the Integration**: Search for "**RF Converter**" in the HACS Integrations section. Click on it and then click the **Download** button.
-4.  **Restart Home Assistant**: Restart the Home Assistant instance to complete the installation.
+RF Converter is in the default catalog, so there is no need to add a custom repository.
+
+**Home Assistant 2026.11 or newer** (HACS is built in as the [Marketplace](https://www.home-assistant.io/integrations/marketplace/)):
+
+[![Open RF Converter in the Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=3735943886&repository=rf_converter&category=integration)
+
+1.  **Open the Repository**: Select the button above, or go to **Settings** \> **Marketplace** and search for "**RF Converter**".
+2.  **Install the Integration**: Select **Install**, review the version shown, and select **Install** again.
+3.  **Restart if Asked**: If Home Assistant reports that a restart is needed, restart it to complete the installation.
+
+**Home Assistant 2026.10 or older** (with [HACS](https://hacs.xyz/) installed):
+
+1.  **Download the Integration**: Open **HACS**, search for "**RF Converter**", open it, and click the **Download** button.
+2.  **Restart Home Assistant**: Restart the Home Assistant instance to complete the installation.
 
 ### 2\. Manual Installation
 
